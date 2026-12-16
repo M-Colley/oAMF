@@ -24,17 +24,17 @@ oAMF is a modular **open-source framework** for **end-to-end argument mining (AM
 
 ## 📖 Table of Contents  
 
-1. [Installation](#installation)  
-2. [Usage](#usage)  
-   - [Deploying and Loading Modules](#deploying-and-loading-modules)  
-   - [Creating and Running an AM Pipeline](#creating-and-running-an-am-pipeline)  
-   - [Drag-and-Drop Interface](#drag-and-drop-interface)  
-   - [Web Interface](#web-interface)  
-3. [📝 xAIF (Extended Argument Interchange Format)](#xaif-extended-argument-interchange-format)  
-4. [📚 Available Modules](#available-modules)  
-5. [📦 Module Development](#module-development)  
-7. [📜 License](#license)  
-8. [📚 Resources](#resources)  
+1. [Installation](#%EF%B8%8F-installation)  
+2. [Usage](#-usage)  
+   - [Deploying and Loading Modules](#-deploying-and-loading-modules)  
+   - [Creating and Running an AM Pipeline](#-creating-and-running-an-am-pipeline)  
+   - [Drag-and-Drop Interface](#%EF%B8%8F-drag-and-drop-interface)  
+   - [Web Interface](#-web-interface)  
+3. [📝 xAIF (Extended Argument Interchange Format)](#-xaif-extended-argument-interchange-format)  
+4. [📚 Available Modules](#-available-modules)  
+5. [📦 Module Development](#-module-development)  
+7. [📜 License](#-license)  
+8. [📚 Resources](#-resources)  
 9. 📖 **Documentation & Tutorials**  
    - [GitHub Docs](https://github.com/arg-tech/oAMF/blob/main/docs/tutorial.md)  
    - [Jupyter Example](https://github.com/arg-tech/oAMF/blob/main/example/example_usage.ipynb)  
@@ -57,7 +57,7 @@ This package allows you to locally deploy and execute AM pipelines with integrat
 
 ### 📂 Deploying and Loading Modules
 
-Modules can be loaded from **GitHub repositories** (for local execution) or **web services** (for remote execution). See details of existing modules here [📚 Available Modules](#available-modules). Below is an example of loading and deploying modules:
+Modules can be loaded from **GitHub repositories** (for local execution) or **web services** (for remote execution). See details of existing modules here [📚 Available Modules](#-available-modules). Below is an example of loading and deploying modules:
 
 ```python
 from oamf import oAMF
